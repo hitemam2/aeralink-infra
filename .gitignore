@@ -1,0 +1,6 @@
+.env
+*.key
+*.pfx
+*.crt
+*.tar
+node_modules/
